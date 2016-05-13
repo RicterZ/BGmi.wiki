@@ -1,1 +1,1 @@
-Welcome to the BGmi wiki!
+# 怎么使用 BGmi
