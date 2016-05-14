@@ -7,9 +7,28 @@
 ## 添加、删除订阅
 当您在所有当季动漫中挑选好您要追的动漫的时候，请用以下命令进行订阅。  
 **注意，如果动漫名称中有特殊字符、空格等，记得用单引号包裹。**  
-命令：`bgmi add 'Re：從零開始的異世界生活'  '線上遊戲的老婆不可能是女生？' '在下坂本，有何貴幹？' 'JoJo的奇妙冒險 不滅鑽石'`  
-当您不想追某个番时，请用如下命令删除订阅：  
-命令：`bgmi delete --name 'Re：從零開始的異世界生活'`  
-抑或删除所有订阅：  
+命令：`bgmi add 'Re：從零開始的異世界生活'  '線上遊戲的老婆不可能是女生？' '在下坂本，有何貴幹？' 'JoJo的奇妙冒險 不滅鑽
+石' '超時空要塞Δ'`  
+当您不想追某个番时，请用如下命令**删除订阅**：  
+命令：`bgmi delete --name '超時空要塞Δ'`  
+抑或**删除所有订阅**：  
 命令：`bgmi delete --clear-all`  
-![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/2.png)
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/2.png)  
+
+## 添加、删除字幕组过滤器
+当您想指定下载某几个字幕组的番时，请用以下命令进行过滤。  
+
+**得到字幕组列表**：
+命令：`bgmi filter 'Re：從零開始的異世界生活'`  
+**请注意，如果字幕组的分隔符为`.`而不是','，说明这个是联合发布的番，只需要订阅`.`分割的最开始的字幕组**  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/3.png)  
+**另外，有的字幕组名称和获取的列表不同，具体请参考 [http://share.dmhy.org](http://share.dmhy.org)**  
+**添加过滤器**：   
+命令：`bgmi filter 'Re：從零開始的異世界生活' 'DHR,惡魔島'`  
+**移除过滤器**：  
+命令：`bgmi filter 'Re：從零開始的異世界生活' 'DHR' --remove`  
+同时你也可以用`--remove-all`选项移除所有过滤器。  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/4.png)  
+最后，用如下命令查看过滤器效果：  
+命令：`bgmi fetch 'Re：從零開始的異世界生活'`  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/5.png)  
