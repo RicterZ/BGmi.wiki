@@ -32,3 +32,12 @@
 最后，用如下命令查看过滤器效果：  
 命令：`bgmi fetch 'Re：從零開始的異世界生活'`  
 ![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/5.png)  
+
+## 安装 xunlei-lixian
+默认 BGmi 依赖于 xunlei-lixian 脚本进行下载。
+当然如果您有时间精力，欢迎提供新的下载方法。请查阅[DownloadService](http://)。  
+
+如下命令**安装 xunlei-lixian**。
+命令：`bgmi install`  
+接着按照下图方式进行配置。  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/7.png)  
