@@ -35,9 +35,28 @@
 
 ## 安装 xunlei-lixian
 默认 BGmi 依赖于 xunlei-lixian 脚本进行下载。
-当然如果您有时间精力，欢迎提供新的下载方法。请查阅[DownloadService](https://github.com/RicterZ/BGmi/wiki/DownloadService)。  
+当然如果您有时间精力，欢迎提供新的下载方法。请查阅 [DownloadService](https://github.com/RicterZ/BGmi/wiki/DownloadService)。  
 
 如下命令**安装 xunlei-lixian**。
 命令：`bgmi install`  
 接着按照下图方式进行配置。  
 ![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/7.png)  
+
+## 下载更新
+当动漫更新时，就可以下载了。  
+命令：`bgmi update --download`  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/6.png)  
+
+推荐将此命令加入到 crontab 里，事实上，在安装的时候默认已经添加到 crontab 了，每两个小时执行一次更新。  
+![](https://raw.githubusercontent.com/RicterZ/BGmi/gh-pages/images/8.png)  
+
+那么，最终更新的番在哪里找到呢？在您的个人目录下的 .bgmi/bangumi 文件下。  
+
+    >>> ~ tree .bgmi/                                                                                                  
+    .bgmi/
+    └── bangumi
+        └── JoJo的奇妙冒險 不滅鑽石
+            └── 6
+                └── [Haretahoo.sub][JoJo's Bizarre Adventure - Diamond is Unbreakable][06][BIG5][720P]
+                    └── [Haretahoo.sub][JoJo's Bizarre Adventure - Diamond is Unbreakable][06][BIG5][720P].MP4
+
