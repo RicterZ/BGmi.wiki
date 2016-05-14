@@ -35,7 +35,7 @@
 
 ## 安装 xunlei-lixian
 默认 BGmi 依赖于 xunlei-lixian 脚本进行下载。
-当然如果您有时间精力，欢迎提供新的下载方法。请查阅[DownloadService](http://)。  
+当然如果您有时间精力，欢迎提供新的下载方法。请查阅[DownloadService](https://github.com/RicterZ/BGmi/wiki/DownloadService)。  
 
 如下命令**安装 xunlei-lixian**。
 命令：`bgmi install`  
